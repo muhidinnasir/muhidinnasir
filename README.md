@@ -1,106 +1,140 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Muhidin Nasir — Senior Mobile Application Engineer" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img src="./assets/banner-light.svg" width="100%" alt="Muhidin Nasir, Senior Mobile Application Engineer. Flutter, Dart, Android and iOS. Addis Ababa, Ethiopia (UTC+3)."></picture>
 
-  <br /><br />
+<p align="center">
+  <a href="https://muhidin-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg"><img src="./assets/buttons/portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
+  <a href="https://muhidin-portfolio.vercel.app/resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/resume-dark.svg"><img src="./assets/buttons/resume-light.svg" height="40" alt="Résumé"></picture></a>
+  <a href="https://www.linkedin.com/in/muhidin-nasir-796a72226"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg"><img src="./assets/buttons/linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
+  <a href="mailto:muhidinnasir48@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg"><img src="./assets/buttons/email-light.svg" height="40" alt="Email muhidinnasir48@gmail.com"></picture></a>
+</p>
 
-  <a href="https://muhidin-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-muhidin--portfolio.vercel.app-c43c17?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://muhidin-portfolio.vercel.app/resume">
-    <img src="https://img.shields.io/badge/Resume-View%20Online-17181c?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhidin-nasir-796a72226">
-    <img src="https://img.shields.io/badge/LinkedIn-Muhidin%20Nasir-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:muhidinnasir48@gmail.com">
-    <img src="https://img.shields.io/badge/Email-muhidinnasir48%40gmail.com-2D333B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+I build Flutter apps for Android and iOS, and I've been doing it for more than five years: social video, courier and freight logistics, ride-hailing, e-commerce and radio streaming. I care about the parts users notice without naming, like video that recovers instead of stalling, screens that work with TalkBack and VoiceOver, and releases that go out quietly.
 
----
+**Now**
 
-### About Me
+- **Senior Mobile App Developer** at Infra Tech Software Services, working on Sydro, a social video platform with 100K+ downloads on Google Play
+- Building **[CourierFlow](https://github.com/muhidinnasir/courierflow-api)**, a courier dispatch backend, in public
 
-I'm a **Senior Mobile Application Engineer** based in Addis Ababa, Ethiopia (`EAT / UTC+3`) with **5+ years of experience** shipping Flutter apps for Android and iOS across social video, freight and courier logistics, ride-hailing, e-commerce, and live audio streaming.
+**Before**
 
-I care about the details users notice without naming: video playback that recovers instead of stalling, screens that work cleanly with TalkBack and VoiceOver, tests that ship with the code, and releases that go out without drama.
+- **Niyat Consultancy:** primary developer of Trucksload Logistics and Wanza Express, and team lead on the Axumite ride-hailing apps
+- **Kegebrew Technology:** built the rider and driver apps now published as Classy Trips
+- **Elnet Technologies:** features, upgrades and production fixes for Taxiye in Java, Flutter and Swift
+- **Ashewa Technology:** seller and delivery apps, plus the FM Addis 97.1 radio app for the Ethiopian Broadcasting Corporation
 
-Alongside my production mobile work, I'm actively building public **backend, AI, cloud, and system-design projects** — clearly separated below from my professional employment history so every claim can be verified.
+## Selected work
 
----
+<a href="https://github.com/muhidinnasir/courierflow-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/courierflow-dark.svg"><img src="./assets/work/courierflow-light.svg" width="100%" alt="CourierFlow API architecture: clients call a FastAPI service backed by PostgreSQL 16, a rule-based dispatch advisor and procedure search with citations"></picture></a>
 
-### Production Experience & Shipped Mobile Apps
+**[CourierFlow API](https://github.com/muhidinnasir/courierflow-api)** is my own project, written from scratch with no employer code. It covers refresh-token rotation with reuse detection, role-based access, an explicit shipment state machine, idempotent requests and an append-only event log. The reasoning is in the [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr).
 
-*Most of my professional code lives in private employer and client repositories. Below are the products I've shipped or contributed to, with links to public store listings.*
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=technology.infratech.sydro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/sydro-dark.svg"><img src="./assets/work/sydro-light.svg" width="100%" alt="Illustration of a social video app"></picture></a><br>
+      <b>Sydro</b><br>
+      <sub>Social video, on the mobile team</sub><br>
+      <sub><a href="https://play.google.com/store/apps/details?id=technology.infratech.sydro">Google Play</a> · <a href="https://apps.apple.com/app/sydro/id6758503133">App Store</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.courier.wanza"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/wanza-express-dark.svg"><img src="./assets/work/wanza-express-light.svg" width="100%" alt="Illustration of a parcel tracking app"></picture></a><br>
+      <b>Wanza Express</b><br>
+      <sub>Courier operations, primary developer</sub><br>
+      <sub><a href="https://play.google.com/store/apps/details?id=com.courier.wanza">Google Play</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.trucksload.logistics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/trucksload-dark.svg"><img src="./assets/work/trucksload-light.svg" width="100%" alt="Illustration of a freight loads app"></picture></a><br>
+      <b>Trucksload Logistics</b><br>
+      <sub>Freight marketplace, primary developer</sub><br>
+      <sub><a href="https://play.google.com/store/apps/details?id=com.trucksload.logistics">Google Play</a> · <a href="https://apps.apple.com/app/trucksload-logistics/id6754762121">App Store</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.classyrider.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/classy-trips-dark.svg"><img src="./assets/work/classy-trips-light.svg" width="100%" alt="Illustration of a ride-hailing app"></picture></a><br>
+      <b>Classy Trips</b><br>
+      <sub>Ride-hailing, built both apps</sub><br>
+      <sub><a href="https://play.google.com/store/apps/details?id=com.classyrider.app">Rider</a> · <a href="https://play.google.com/store/apps/details?id=com.classydriver.app">Driver</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.ashewasellermobile.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/ashewa-seller-dark.svg"><img src="./assets/work/ashewa-seller-light.svg" width="100%" alt="Illustration of a seller orders app"></picture></a><br>
+      <b>Ashewa Seller</b><br>
+      <sub>Marketplace seller app, sole developer</sub><br>
+      <sub><a href="https://play.google.com/store/apps/details?id=com.ashewasellermobile.app">Google Play</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/muhidinnasir/mini_catalog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/mini-catalog-dark.svg"><img src="./assets/work/mini-catalog-light.svg" width="100%" alt="Illustration of a product catalogue app"></picture></a><br>
+      <b>Mini Catalog</b><br>
+      <sub>Public Flutter sample with 41 tests</sub><br>
+      <sub><a href="https://github.com/muhidinnasir/mini_catalog">Source code</a></sub>
+    </td>
+  </tr>
+</table>
 
-| Product | Role & Scope | Platform / Stack | Store |
-| :--- | :--- | :--- | :--- |
-| **Sydro** · *Infra Tech Software Services* | Mobile engineer on a social video platform (`100K+` downloads on Google Play). Focus across playback reliability, live streaming, creator and account features, accessibility and test automation, and releases & monitoring. | Android · iOS<br/>`Flutter` `GetX` `Firebase` `Sentry` | [Play Store](https://play.google.com/store/apps/details?id=technology.infratech.sydro) · [App Store](https://apps.apple.com/app/sydro/id6758503133) |
-| **Wanza Express** · *Niyat Consultancy* | Primary developer of a courier operations app: shipment registration, branch transfers, payment/tax recording, and role-based access over Keycloak OIDC. | Android<br/>`Flutter` `Riverpod` `Keycloak` `SignalR` | [Play Store](https://play.google.com/store/apps/details?id=com.courier.wanza) |
-| **Trucksload Logistics** · *Niyat Consultancy* | Primary developer of a freight marketplace: live truck tracking over SignalR on Google Maps, load bidding, and Telebirr wallet top-up via native SDK bridge. | Android · iOS<br/>`Flutter` `Riverpod` `SignalR` `Google Maps` | [Play Store](https://play.google.com/store/apps/details?id=com.trucksload.logistics) · [App Store](https://apps.apple.com/app/trucksload-logistics/id6754762121) |
-| **Classy Trips** · *Rider & Driver* | Built both apps from the first commit (originally Kegeberew Taxi): dispatch & live tracking over GraphQL subscriptions, driver background service with overlay alerts, Chapa wallet. | Android<br/>`Flutter` `Provider` `GraphQL` `Google Maps` | [Rider](https://play.google.com/store/apps/details?id=com.classyrider.app) · [Driver](https://play.google.com/store/apps/details?id=com.classydriver.app) |
-| **Ashewa Seller** · *Ashewa Technology* | Sole developer of the vendor marketplace app: products, pricing, and subscriptions over GraphQL with PDF order export. | Android<br/>`Flutter` `BLoC` `GraphQL` | [Play Store](https://play.google.com/store/apps/details?id=com.ashewasellermobile.app) |
+<sub>The app screens above are illustrations, not screenshots. Source code for the store apps belongs to the companies that own them.</sub>
 
-*Additional shipped and client work:* **Axumite** (ride-hailing apps, team lead), **Ashewa Delivery** (v1.0 → v2.4), **FM Addis 97.1** (radio streaming for EBC), **Delalaye** (broker marketplace), **Taxiye** (maintenance across Java, Flutter & Swift apps), and a full-stack client **rewards platform** (`Flutter`, `Kotlin`, `NestJS`, `PostgreSQL`, `Next.js`). Full timeline on [muhidin-portfolio.vercel.app](https://muhidin-portfolio.vercel.app).
+## Public code
 
----
+| Repository | What to look at | Status |
+| :-- | :-- | :-- |
+| [**courierflow-api**](https://github.com/muhidinnasir/courierflow-api) | Python, FastAPI, PostgreSQL. [Architecture](https://github.com/muhidinnasir/courierflow-api/blob/main/docs/architecture.md), [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr) and a dispatch assistant that cites its sources | [![CI](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml) |
+| [**mini_catalog**](https://github.com/muhidinnasir/mini_catalog) | Flutter, Clean Architecture, BLoC. Offline cache, debounced search and 41 tests, built in one day as a technical assessment | [![CI](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml) |
 
-### Public Repositories & Portfolio Projects
+## Tech
 
-*Independent public repositories demonstrating code structure, testing, and active expansion into full-stack, backend, and cloud engineering.*
+**Mobile, in production**
 
-| Repository | Type | What It Shows | Stack |
-| :--- | :--- | :--- | :--- |
-| **[`courierflow-api`](https://github.com/muhidinnasir/courierflow-api)** | Portfolio Project *(Backend / DevOps)* | Clean-room courier & shipment dispatch API: Argon2id + JWT refresh-token rotation with reuse detection, RBAC, explicit state machine, durable `Idempotency-Key` support, append-only audit log, Alembic migrations, Docker Compose, Terraform starter, C4 Mermaid diagrams, ADRs, and PostgreSQL 16 CI. | `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Docker` `Pytest` |
-| **[`mini_catalog`](https://github.com/muhidinnasir/mini_catalog)** | Public Code Sample *(Mobile)* | Clean Architecture + BLoC product catalog built in one day as a technical assessment: debounced search, category filters, offline cache fallback, 41 passing unit/widget/BLoC tests, and GitHub Actions CI. | `Flutter` `Dart` `BLoC` `Dio` `get_it` `mocktail` |
+![Flutter](https://img.shields.io/badge/Flutter-22242a?style=flat-square&logo=flutter&logoColor=54C5F8) ![Dart](https://img.shields.io/badge/Dart-22242a?style=flat-square&logo=dart&logoColor=40C4FF) ![Kotlin](https://img.shields.io/badge/Kotlin-22242a?style=flat-square&logo=kotlin&logoColor=A97BFF) ![Java](https://img.shields.io/badge/Java-22242a?style=flat-square&logo=openjdk&logoColor=F89820) ![Swift](https://img.shields.io/badge/Swift-22242a?style=flat-square&logo=swift&logoColor=F05138) ![Android](https://img.shields.io/badge/Android-22242a?style=flat-square&logo=android&logoColor=3DDC84) ![iOS](https://img.shields.io/badge/iOS-22242a?style=flat-square&logo=apple&logoColor=white) ![BLoC](https://img.shields.io/badge/BLoC-22242a?style=flat-square) ![Riverpod](https://img.shields.io/badge/Riverpod-22242a?style=flat-square) ![GetX](https://img.shields.io/badge/GetX-22242a?style=flat-square) ![Provider](https://img.shields.io/badge/Provider-22242a?style=flat-square)
 
----
+**Integrations and delivery, in production**
 
-### Technical Expertise
+![GraphQL](https://img.shields.io/badge/GraphQL-22242a?style=flat-square&logo=graphql&logoColor=E10098) ![SignalR](https://img.shields.io/badge/SignalR-22242a?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-22242a?style=flat-square&logo=firebase&logoColor=FFCA28) ![Google Maps](https://img.shields.io/badge/Google_Maps-22242a?style=flat-square&logo=googlemaps&logoColor=4285F4) ![Keycloak OIDC](https://img.shields.io/badge/Keycloak_OIDC-22242a?style=flat-square&logo=keycloak&logoColor=white) ![Telebirr and Chapa](https://img.shields.io/badge/Telebirr_and_Chapa-22242a?style=flat-square) ![Sentry](https://img.shields.io/badge/Sentry-22242a?style=flat-square&logo=sentry&logoColor=A98FE0) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-22242a?style=flat-square&logo=githubactions&logoColor=2088FF) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-22242a?style=flat-square&logo=gitlab&logoColor=FC6D26) ![fastlane](https://img.shields.io/badge/fastlane-22242a?style=flat-square&logo=fastlane&logoColor=white)
 
-| Track | Technologies |
-| :--- | :--- |
-| **Core Mobile (Production)** | `Flutter` `Dart` `Kotlin` (platform channels & Android services) `Java` & `Swift` (existing app maintenance) `GetX` `Riverpod` `BLoC` `Provider` `Clean Architecture` `go_router` |
-| **Integrations & Quality (Production)** | `REST` `GraphQL Subscriptions` `SignalR` `Firebase` `Google Maps API` `Keycloak OIDC` `Telebirr / Chapa SDKs` `Unit & Widget Testing` `TalkBack & VoiceOver Accessibility` `Sentry` `GitHub Actions` `GitLab CI` `fastlane` |
-| **Full-Stack, Backend & Cloud (Portfolio Track)** | `Python` `FastAPI` `SQLAlchemy` `Alembic` `PostgreSQL` `Redis` `TypeScript` `Node.js / NestJS` `Next.js` `React` `Docker` `Terraform` `OpenAPI` `Pytest` |
+**Backend and web, in public projects and client work**
 
----
+![Python](https://img.shields.io/badge/Python-22242a?style=flat-square&logo=python&logoColor=FFD43B) ![FastAPI](https://img.shields.io/badge/FastAPI-22242a?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-22242a?style=flat-square&logo=postgresql&logoColor=6AA0D8) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-22242a?style=flat-square&logo=sqlalchemy&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-22242a?style=flat-square&logo=docker&logoColor=2496ED) ![pytest](https://img.shields.io/badge/pytest-22242a?style=flat-square&logo=pytest&logoColor=0A9EDC) ![TypeScript](https://img.shields.io/badge/TypeScript-22242a?style=flat-square&logo=typescript&logoColor=3178C6) ![NestJS](https://img.shields.io/badge/NestJS-22242a?style=flat-square&logo=nestjs&logoColor=E0234E) ![Next.js](https://img.shields.io/badge/Next.js-22242a?style=flat-square&logo=nextdotjs&logoColor=white)
 
-### Engineering Case Studies
+## Where CourierFlow is going
 
-Generalized technical write-ups with flow diagrams on my portfolio (no employer code, internal metrics, or proprietary details):
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg"><img src="./assets/roadmap-light.svg" width="100%" alt="CourierFlow roadmap. Done: backend API. First version done: dispatch assistant with search and citations, with an LLM next. Planned: system design, cloud, and an offline-first mobile client."></picture>
 
-- [Recovering playback that has stalled](https://muhidin-portfolio.vercel.app/#engineering) — Watchdog timers, in-place recovery, and bounded player pools.
-- [Live vehicle tracking over an unreliable network](https://muhidin-portfolio.vercel.app/#engineering) — Reconnecting hub client, group re-subscription, and bearing-interpolated markers.
-- [A native payment SDK behind one Dart call](https://muhidin-portfolio.vercel.app/#engineering) — Clean platform-channel boundary keeping Dart UI free of native SDK details.
+## Activity
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhidinnasir/muhidinnasir/output/activity-dark.svg"><img src="https://raw.githubusercontent.com/muhidinnasir/muhidinnasir/output/activity-light.svg" width="100%" alt="Public GitHub contributions over the last six months, redrawn every day"></picture>
 
-### How I Work
+<sub>Public activity on this account. Most of my day-to-day work is in private company repositories.</sub>
 
-- **Tests ship with the code:** Behavior changes come paired with unit/widget/integration tests verified to pass in CI.
-- **Real-device checks before review:** Visual, playback, and accessibility changes are checked on physical devices, including TalkBack and VoiceOver.
-- **Small, single-purpose changes:** Commits and pull requests stay focused, readable, and easy to bisect or revert.
-- **Root cause over symptoms:** Write down *why* a bug happened and fix the underlying cause rather than masking it.
+<details>
+<summary><b>Engineering case studies</b></summary>
+<br>
 
----
+General write-ups with flow diagrams, with no employer code or internal figures:
 
-### Public Engineering Roadmap
+- [Recovering playback that has stalled](https://muhidin-portfolio.vercel.app/#stalled-playback-title)
+- [Live vehicle tracking over an unreliable network](https://muhidin-portfolio.vercel.app/#live-tracking-title)
+- [A native payment SDK behind one Dart call](https://muhidin-portfolio.vercel.app/#payment-bridge-title)
 
-*Building one cohesive logistics platform across backend, AI, architecture, cloud, and offline-first mobile — independent of employer work.*
+</details>
 
-<img src="./assets/roadmap.svg" alt="5-Phase Public Engineering Roadmap" width="100%" />
+<details>
+<summary><b>How I work</b></summary>
+<br>
 
----
+- **Tests ship with the code.** A behaviour change and the test that guards it land together.
+- **Real devices before review.** Visual, playback and accessibility changes are checked on a phone, including with TalkBack and VoiceOver.
+- **One reason per change.** Commits and pull requests stay small enough to read, bisect and revert.
+- **Root cause first.** I write down why a bug happened, then fix that.
 
-### Education & Languages
+</details>
 
-- **B.Sc. in Information Technology** — Mettu University (2021)
-- **Languages:** English (Professional working) · Amharic (Native) · Afaan Oromo (Native)
+<details>
+<summary><b>Education and languages</b></summary>
+<br>
 
----
+- B.Sc. in Information Technology, Mettu University, 2021
+- English (professional working), Amharic (native), Afaan Oromo (native)
 
-<div align="center">
-  <sub>Open to international remote roles, technical leadership, and freelance mobile or full-stack engagements.<br />
-  <a href="https://muhidin-portfolio.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/muhidin-nasir-796a72226">LinkedIn</a> · <a href="mailto:muhidinnasir48@gmail.com">muhidinnasir48@gmail.com</a></sub>
-</div>
+</details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" width="100%" alt=""></picture>
+
+<p align="center">Open to international remote roles and freelance mobile or full-stack work.<br><a href="mailto:muhidinnasir48@gmail.com">muhidinnasir48@gmail.com</a></p>
