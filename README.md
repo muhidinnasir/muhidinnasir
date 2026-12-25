@@ -97,12 +97,6 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg"><img src="./assets/roadmap-light.svg" width="100%" alt="CourierFlow roadmap. Done: backend API. First version done: dispatch assistant with search and citations, with an LLM next. Planned: system design, cloud, and an offline-first mobile client."></picture>
 
-## Activity
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhidinnasir/muhidinnasir/output/activity-dark.svg"><img src="https://raw.githubusercontent.com/muhidinnasir/muhidinnasir/output/activity-light.svg" width="100%" alt="Public GitHub contributions over the last six months, redrawn every day"></picture>
-
-<sub>Public activity on this account. Most of my day-to-day work is in private company repositories.</sub>
-
 <details>
 <summary><b>Engineering case studies</b></summary>
 <br>
