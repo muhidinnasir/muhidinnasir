@@ -76,7 +76,7 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 
 | Repository | What to look at | Status |
 | :-- | :-- | :-- |
-| [**courierflow-api**](https://github.com/muhidinnasir/courierflow-api) | Python, FastAPI, PostgreSQL. [Architecture](https://github.com/muhidinnasir/courierflow-api/blob/main/docs/architecture.md), [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr) and a dispatch assistant that cites its sources | [![CI](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml) |
+| [**courierflow-api**](https://github.com/muhidinnasir/courierflow-api) | Python, FastAPI, PostgreSQL. [Architecture](https://github.com/muhidinnasir/courierflow-api/blob/main/docs/architecture.md), [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr), [v0.2.0 OpenAPI release](https://github.com/muhidinnasir/courierflow-api/releases/tag/v0.2.0) and a dispatch assistant that cites its sources | [![CI](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml) |
 | [**mini_catalog**](https://github.com/muhidinnasir/mini_catalog) | Flutter, Clean Architecture, BLoC. Offline cache, debounced search and 41 tests, built in one day as a technical assessment | [![CI](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml) |
 
 ## Tech
@@ -128,6 +128,15 @@ General write-ups with flow diagrams, with no employer code or internal figures:
 - English (professional working), Amharic (native), Afaan Oromo (native)
 
 </details>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhidinnasir/muhidinnasir/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/muhidinnasir/muhidinnasir/output/snake-light.svg" width="100%" alt="Animated GitHub contribution graph">
+  </picture>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" width="100%" alt=""></picture>
 
