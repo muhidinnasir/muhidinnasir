@@ -76,7 +76,7 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 
 | Repository | What to look at | Status |
 | :-- | :-- | :-- |
-| [**courierflow-api**](https://github.com/muhidinnasir/courierflow-api) | Python, FastAPI, PostgreSQL. [Architecture](https://github.com/muhidinnasir/courierflow-api/blob/main/docs/architecture.md), [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr), [v0.2.0 OpenAPI release](https://github.com/muhidinnasir/courierflow-api/releases/tag/v0.2.0) and a dispatch assistant that cites its sources | [![CI](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml) |
+| [**courierflow-api**](https://github.com/muhidinnasir/courierflow-api) | Python, FastAPI, PostgreSQL. [Architecture](https://github.com/muhidinnasir/courierflow-api/blob/main/docs/architecture.md), [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr), [v1.0.0 OpenAPI release](https://github.com/muhidinnasir/courierflow-api/releases/tag/v1.0.0) and a dispatch assistant that cites its sources | [![CI](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml) |
 | [**mini_catalog**](https://github.com/muhidinnasir/mini_catalog) | Flutter, Clean Architecture, BLoC. Offline cache, debounced search and 41 tests, built in one day as a technical assessment | [![CI](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml) |
 
 ## Tech
