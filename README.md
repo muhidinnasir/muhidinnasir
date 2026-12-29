@@ -95,7 +95,7 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 
 ## Where CourierFlow is going
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg"><img src="./assets/roadmap-light.svg" width="100%" alt="CourierFlow roadmap. Done: backend API. First version done: dispatch assistant with search and citations, with an LLM next. Planned: system design, cloud, and an offline-first mobile client."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-dark.svg"><img src="./assets/roadmap-light.svg" width="100%" alt="CourierFlow roadmap. Released as v1.0.0: backend API, dispatch assistant, offline-first mobile app and web console. Planned: running it live on AWS."></picture>
 
 <details>
 <summary><b>Engineering case studies</b></summary>

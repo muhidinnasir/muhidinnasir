@@ -260,11 +260,11 @@ def courierflow(t: Theme) -> None:
 # --- Roadmap ----------------------------------------------------------------
 
 PHASES = (
-    ("done", "Done", "Backend API", ("Auth, shipments,", "audit log, CI")),
-    ("part", "First version done", "Dispatch assistant", ("Search and citations;", "LLM comes next")),
-    ("plan", "Planned", "System design", ("Caching, events,", "load testing")),
-    ("plan", "Planned", "Cloud", ("AWS, Terraform,", "runbooks")),
-    ("plan", "Planned", "Mobile client", ("Offline-first Flutter", "and Kotlin")),
+    ("done", "v1.0.0", "Backend API", ("Auth, shipments,", "events, metrics")),
+    ("done", "v1.0.0", "Assistant", ("Streaming answers", "with citations")),
+    ("done", "v1.0.0", "Mobile app", ("Offline-first Flutter", "and Kotlin")),
+    ("done", "v1.0.0", "Web console", ("Next.js, with a demo", "in the browser")),
+    ("plan", "Planned", "Live cloud", ("AWS, from the", "checked Terraform")),
 )
 
 
@@ -273,25 +273,22 @@ def roadmap(t: Theme) -> None:
     xs = [36 + i * step for i in range(5)]
     y = 72
     body = rect(0.5, 0.5, W - 1, h - 1, 18, t.bg, t.line)
-    body += f'<path d="M{xs[1]} {y}H{W - 30}" stroke="{t.line_strong}" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>'
-    body += f'<path d="M{xs[0]} {y}H{xs[1]}" stroke="{t.accent}" stroke-width="3"/>'
+    last_done = max(i for i, phase in enumerate(PHASES) if phase[0] == "done")
+    body += f'<path d="M{xs[last_done]} {y}H{W - 30}" stroke="{t.line_strong}" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>'
+    body += f'<path d="M{xs[0]} {y}H{xs[last_done]}" stroke="{t.accent}" stroke-width="3"/>'
     for x, (state, label, name, detail) in zip(xs, PHASES):
         cx = x + 8
         if state == "done":
             body += circle(cx, y, 10, t.accent) + f'<path d="M{cx - 4} {y}l3 3.500l5.500-6.500" stroke="{t.accent_fg}" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>'
-        elif state == "part":
-            body += circle(cx, y, 10, t.accent, extra='class="pulse"') + circle(cx, y, 9, t.bg, t.accent, 3) + circle(cx, y, 3.5, t.accent)
         else:
             body += circle(cx, y, 8, t.bg, t.line_strong, 2.5)
         body += text(label, x, y - 28, 13, t.accent if state != "plan" else t.subtle, "strong")
         body += text(name, x, y + 42, 15.5, t.fg, "title")
         for i, line in enumerate(detail):
             body += text(line, x, y + 65 + i * 18, 13, t.muted)
-    css = (".pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.600s ease-out infinite}"
-           "@keyframes pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.200);opacity:0}}")
-    title = ("Roadmap: backend API is done, the dispatch assistant has a first version, "
-             "then system design, cloud and an offline-first mobile client are planned")
-    save("roadmap", t, document(W, h, title, body, css))
+    title = ("Roadmap: the backend API, dispatch assistant, mobile app and web console are released as v1.0.0. "
+             "Running it live in the cloud is planned")
+    save("roadmap", t, document(W, h, title, body))
 
 
 # --- Buttons and footer -----------------------------------------------------
