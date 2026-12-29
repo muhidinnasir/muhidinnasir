@@ -148,6 +148,53 @@ def screen_catalog() -> str:
     return out
 
 
+def rail(x, y, w, reached, colour, base) -> str:
+    """A five-stop route, travelled up to stop `reached` (0 to 4)."""
+    xs = [x + i * w / 4 for i in range(5)]
+    out = f'<path d="M{x} {y}H{x + w}" stroke="#fff" stroke-opacity=".3" stroke-width="2" stroke-dasharray="2 4"/>'
+    out += rect(x, y - 1, xs[reached] - x, 2, 1, "#fff")
+    for i, stop in enumerate(xs):
+        if i == reached:
+            out += circle(stop, y, 5.5, colour) + circle(stop, y, 2, base)
+        elif i < reached:
+            out += circle(stop, y, 2.5, "#fff")
+        else:
+            out += circle(stop, y, 2.8, base, "#ffffff80", 1.2)
+    return out
+
+
+def screen_offline() -> str:
+    base, accent = "#0f1013", DARK.accent
+    out = text("Deliveries", 14, 48, 17, "#fff", "title")
+    out += rect(8, 60, 134, 30, 6, AMBER, extra='fill-opacity=".16"') + rect(8, 60, 2.5, 30, 1, AMBER)
+    out += text("Offline, 2 changes saved", 17, 78.5, 9, AMBER, "strong")
+    for i, (reached, waiting) in enumerate(((3, False), (2, True), (1, True))):
+        y = 102 + i * 64
+        out += bar(14, y + 4, 34, 0.85) + bar(106, y + 4, 30, 0.85) + rail(17, y + 24, 116, reached, accent, base)
+        out += (circle(17, y + 42, 3, AMBER) + bar(25, y + 40, 46, 0.55, 4, AMBER)) if waiting else bar(14, y + 40, 38, 0.35, 4)
+        out += f'<path d="M0 {y + 56}H150" stroke="#fff" stroke-opacity=".18" stroke-dasharray="4 4"/>'
+    return out
+
+
+def console(x: float, y: float) -> str:
+    """A browser window, 300 x 200, with a dispatch board in it."""
+    base, accent = "#0f1013", DARK.accent
+    out = (f'<g transform="translate({x} {y})">' + rect(-4, -4, 308, 208, 14, "#1d1f25", "#4a4d56")
+           + '<clipPath id="w"><rect width="300" height="200" rx="10"/></clipPath><g clip-path="url(#w)">'
+           + rect(0, 0, 300, 200, 0, base) + rect(0, 0, 300, 20, 0, "#1a1c22"))
+    out += "".join(circle(12 + i * 10, 10, 2.8, "#4a4d56") for i in range(3)) + rect(48, 5, 120, 10, 5, "#2a2d35")
+    out += text("Dispatch board", 14, 44, 14, "#fff", "title") + rail(20, 64, 168, 3, accent, base)
+    for i, (colour, label) in enumerate(((accent, "Late"), (AMBER, "At risk"), (MINT, "On time"), (SKY, "Assigned"))):
+        y = 84 + i * 28
+        out += (rect(14, y, 180, 22, 6, "#17191f", "#2a2d35") + bar(22, y + 9, 40, 0.75, 4) + bar(70, y + 9, 34, 0.3, 4)
+                + pill(188 - width(label, 8.5, "strong") - 14, y + 3, label, colour))
+    out += rect(208, 20, 92, 180, 0, "#15171c") + text("Assistant", 217, 44, 10, "#fff", "title")
+    for i, w in enumerate((70, 62, 72, 44)):
+        out += bar(217, 58 + i * 10, w, 0.45, 4)
+    out += pill(217, 104, "[1] Source", accent, 8) + rect(214, 174, 80, 16, 8, "#22252c") + circle(285, 182, 4, accent)
+    return out + "</g></g>"
+
+
 SCREEN_CSS = (
     ".draw{stroke-dasharray:100;animation:draw 7s cubic-bezier(.4,0,.2,1) infinite}"
     "@keyframes draw{0%{stroke-dashoffset:100}45%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}"
@@ -177,6 +224,23 @@ def work_cards(t: Theme) -> None:
             + rect(0.5, 0.5, 399, 269, 16, "none", t.line)
         )
         save(f"work/{name}", t, document(400, 270, title, body, SCREEN_CSS))
+
+
+def client_cards(t: Theme) -> None:
+    """The two CourierFlow clients, side by side under the API diagram."""
+    for name, art, title in (
+        ("courierflow-mobile", phone(125, 28, screen_offline(), "#0f1013", "s"),
+         "Illustration: a courier's deliveries while offline, with two changes waiting to be sent"),
+        ("courierflow-web", console(50, 35),
+         "Illustration: a dispatch board in a browser, with an assistant next to it"),
+    ):
+        body = (
+            '<clipPath id="card"><rect width="400" height="270" rx="16"/></clipPath><g clip-path="url(#card)">'
+            + rect(0, 0, 400, 270, 0, t.raised)
+            + rect(0, 0, 400, 270, 0, t.accent, extra='fill-opacity=".1"')
+            + art + "</g>" + rect(0.5, 0.5, 399, 269, 16, "none", t.line)
+        )
+        save(f"work/{name}", t, document(400, 270, title, body))
 
 
 # --- Banner -----------------------------------------------------------------
@@ -321,6 +385,7 @@ def main() -> None:
         banner(theme)
         work_cards(theme)
         courierflow(theme)
+        client_cards(theme)
         roadmap(theme)
         buttons(theme)
         footer(theme)

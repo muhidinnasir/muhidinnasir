@@ -12,7 +12,7 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 **Now**
 
 - **Senior Mobile App Developer** at Infra Tech Software Services, working on Sydro, a social video platform with 100K+ downloads on Google Play
-- Building **[CourierFlow](https://github.com/muhidinnasir/courierflow-api)**, a courier dispatch backend, in public
+- Building **CourierFlow**, a courier dispatch system, in public: the [API](https://github.com/muhidinnasir/courierflow-api), an offline-first [mobile app](https://github.com/muhidinnasir/courierflow-mobile) and a [web console](https://github.com/muhidinnasir/courierflow-web)
 
 **Before**
 
@@ -26,6 +26,23 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 <a href="https://github.com/muhidinnasir/courierflow-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/courierflow-dark.svg"><img src="./assets/work/courierflow-light.svg" width="100%" alt="CourierFlow API architecture: clients call a FastAPI service backed by PostgreSQL 16, a rule-based dispatch advisor and procedure search with citations"></picture></a>
 
 **[CourierFlow API](https://github.com/muhidinnasir/courierflow-api)** is my own project, written from scratch with no employer code. It covers refresh-token rotation with reuse detection, role-based access, an explicit shipment state machine, idempotent requests and an append-only event log. The reasoning is in the [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/muhidinnasir/courierflow-mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/courierflow-mobile-dark.svg"><img src="./assets/work/courierflow-mobile-light.svg" width="100%" alt="Illustration of a courier app working offline, with two changes waiting to be sent"></picture></a><br>
+      <b>CourierFlow Mobile</b><br>
+      <sub>Flutter and Kotlin. Couriers work without a signal, and each change reaches the server once, in order.</sub><br>
+      <sub><a href="https://github.com/muhidinnasir/courierflow-mobile">Source code</a> · <a href="https://github.com/muhidinnasir/courierflow-mobile/releases/tag/v1.0.0">Demo APK</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/muhidinnasir/courierflow-web"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/courierflow-web-dark.svg"><img src="./assets/work/courierflow-web-light.svg" width="100%" alt="Illustration of a dispatch board in a browser with an assistant beside it"></picture></a><br>
+      <b>CourierFlow Web</b><br>
+      <sub>Next.js and TypeScript. Public tracking, a dispatch console, and an assistant that numbers its sources.</sub><br>
+      <sub><a href="https://github.com/muhidinnasir/courierflow-web">Source code</a> · <a href="https://github.com/muhidinnasir/courierflow-web#try-it-in-one-minute">Run the demo</a></sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -77,6 +94,8 @@ I build Flutter apps for Android and iOS, and I've been doing it for more than f
 | Repository | What to look at | Status |
 | :-- | :-- | :-- |
 | [**courierflow-api**](https://github.com/muhidinnasir/courierflow-api) | Python, FastAPI, PostgreSQL. [Architecture](https://github.com/muhidinnasir/courierflow-api/blob/main/docs/architecture.md), [decision records](https://github.com/muhidinnasir/courierflow-api/tree/main/docs/adr), [v1.0.0 OpenAPI release](https://github.com/muhidinnasir/courierflow-api/releases/tag/v1.0.0) and a dispatch assistant that cites its sources | [![CI](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-api/actions/workflows/ci.yml) |
+| [**courierflow-mobile**](https://github.com/muhidinnasir/courierflow-mobile) | Flutter, Riverpod, Drift, Kotlin. [Offline queue](https://github.com/muhidinnasir/courierflow-mobile/blob/main/docs/adr/0001-offline-queue.md), single-flight token refresh, [OWASP MASVS checklist](https://github.com/muhidinnasir/courierflow-mobile/blob/main/docs/owasp-masvs-checklist.md) and the [v1.0.0 release](https://github.com/muhidinnasir/courierflow-mobile/releases/tag/v1.0.0) with a demo APK | [![CI](https://github.com/muhidinnasir/courierflow-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-mobile/actions/workflows/ci.yml) |
+| [**courierflow-web**](https://github.com/muhidinnasir/courierflow-web) | Next.js, TypeScript, Tailwind CSS. [Tokens kept on the server](https://github.com/muhidinnasir/courierflow-web/blob/main/docs/adr/0001-server-held-tokens-and-single-flight-refresh.md), streamed answers, Playwright and accessibility tests, and the [v1.0.0 release](https://github.com/muhidinnasir/courierflow-web/releases/tag/v1.0.0) | [![CI](https://github.com/muhidinnasir/courierflow-web/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/courierflow-web/actions/workflows/ci.yml) |
 | [**mini_catalog**](https://github.com/muhidinnasir/mini_catalog) | Flutter, Clean Architecture, BLoC. Offline cache, debounced search and 41 tests, built in one day as a technical assessment | [![CI](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml/badge.svg)](https://github.com/muhidinnasir/mini_catalog/actions/workflows/ci.yml) |
 
 ## Tech
