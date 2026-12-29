@@ -248,7 +248,7 @@ def courierflow(t: Theme) -> None:
         + node(566, 242, 242, "Procedure search", "BM25 and n-grams, with citations")
     )
     x = 32
-    for label in ("32 tests", "5 decision records", "CI on PostgreSQL 16"):
+    for label in ("37 tests", "6 decision records", "CI on PostgreSQL 16"):
         w = width(label, 13.5, "strong") + 24
         body += rect(x, 262, w, 30, 15, t.raised, t.line_strong) + text(label, x + 12, 282, 13.5, t.fg, "strong")
         x += w + 8
